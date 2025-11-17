@@ -6,7 +6,7 @@ import { Text } from "@/components/Text/Text";
 
 const LINKS = [
   {
-    title: "Docs!",
+    title: "Categories",
     href: "https://turborepo.com/docs",
     description: "Find in-depth information about Turborepo features and API.",
   },
